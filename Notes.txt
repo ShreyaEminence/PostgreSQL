@@ -1,0 +1,18 @@
+What is GraphQL ??
+- mordern approach to handle api.
+- developed by facebook meta,2012 and open-source/released for everyone in 2015.
+- query lang used for api 
+- allow client to request exactly the data it needs,nothing more or less.
+- faster,flexible,efficient
+
+Why needed??
+- Since REST Api leads to condition of overfetching or under fetching 
+- to get result in single hit 
+
+Diff btw REST Api and GraphQL
+REST Api have diff endpoints for diff resource. eg; comments ,posts,etc 
+Fixed endpoints, returns full data
+GraphQL - Single endpoint, fetches exactly what you request,Dynamic, designed by client
+-used for large projects.
+REST Api - Over/Underfetching	, 	Often needed (/v1/, /v2/)	, Fixed, designed by server
+used for smaller projects
